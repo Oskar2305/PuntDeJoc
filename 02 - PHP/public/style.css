@@ -1,0 +1,257 @@
+/* ==========================================================
+   Frutiger Aero theme: sky gradients, glass panels, glossy
+   aqua buttons, bubbles and a touch of green.
+   Only CSS: the HTML markup is untouched.
+   ========================================================== */
+
+/* ---------- Sky background ---------- */
+html{
+  min-height:100%;
+  background:
+    radial-gradient(ellipse 70% 40% at 50% -5%,rgba(255,255,255,.95),rgba(255,255,255,0)),
+    radial-gradient(ellipse 90% 30% at 50% 108%,rgba(90,200,80,.85),rgba(90,200,80,0)),
+    linear-gradient(180deg,#5ec4f5 0%,#a8e4fb 40%,#d9f6ff 70%,#c8f3c0 100%);
+  background-attachment:fixed;
+}
+
+/* ---------- Page ---------- */
+body{
+  font-family:"Segoe UI","Frutiger","Frutiger Linotype","Myriad Pro","Trebuchet MS",system-ui,sans-serif;
+  max-width:65rem;
+  margin:2rem auto;
+  padding:0 1rem;
+  line-height:1.6;
+  color:#12304a;
+}
+
+/* Floating bubbles (decorative, behind everything) */
+body::before{
+  --ring:radial-gradient(circle closest-side,rgba(255,255,255,.05) 0,rgba(255,255,255,.12) 62%,rgba(255,255,255,.6) 93%,rgba(255,255,255,0) 100%);
+  --hl:radial-gradient(circle at 32% 28%,rgba(255,255,255,.9),rgba(255,255,255,0) 22%);
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  background:
+    var(--hl) 6% 16% / 7rem 7rem no-repeat,
+    var(--ring) 6% 16% / 7rem 7rem no-repeat,
+    var(--hl) 94% 10% / 4.5rem 4.5rem no-repeat,
+    var(--ring) 94% 10% / 4.5rem 4.5rem no-repeat,
+    var(--hl) 90% 62% / 9rem 9rem no-repeat,
+    var(--ring) 90% 62% / 9rem 9rem no-repeat,
+    var(--hl) 3% 72% / 5rem 5rem no-repeat,
+    var(--ring) 3% 72% / 5rem 5rem no-repeat,
+    var(--hl) 48% 94% / 3rem 3rem no-repeat,
+    var(--ring) 48% 94% / 3rem 3rem no-repeat;
+}
+
+/* ---------- Navigation: glass bar with glossy aqua pills ---------- */
+nav{
+  display:flex;
+  gap:.6rem;
+  flex-wrap:wrap;
+  padding:.55rem;
+  border-radius:999px;
+  background:linear-gradient(180deg,rgba(255,255,255,.7),rgba(255,255,255,.35));
+  border:1px solid rgba(255,255,255,.85);
+  box-shadow:0 6px 20px rgba(0,100,160,.25),inset 0 1px 0 #fff;
+  -webkit-backdrop-filter:blur(10px);
+  backdrop-filter:blur(10px);
+}
+nav a{
+  color:#063a66;
+  text-decoration:none;
+  font-weight:600;
+  padding:.45rem 1.3rem;
+  border-radius:999px;
+  border:1px solid rgba(10,110,170,.65);
+  background:linear-gradient(180deg,#f2fcff 0%,#b5ecff 48%,#7fd8f7 52%,#b9f0ff 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 2px 6px rgba(0,80,140,.35);
+  text-shadow:0 1px 0 rgba(255,255,255,.8);
+  transition:filter .2s,transform .2s,box-shadow .2s;
+}
+nav a:hover{
+  filter:brightness(1.07) saturate(1.2);
+  transform:translateY(-1px);
+  box-shadow:inset 0 1px 0 #fff,0 4px 10px rgba(0,80,140,.4);
+}
+nav a:active{transform:translateY(1px);filter:brightness(.97)}
+
+/* ---------- Main content: frosted glass panel ---------- */
+main{
+  position:relative;
+  isolation:isolate;
+  margin-top:1.5rem;
+  padding:1.5rem 2rem 2rem;
+  border-radius:1.5rem;
+  background:rgba(255,255,255,.58);
+  border:1px solid rgba(255,255,255,.85);
+  box-shadow:0 12px 40px rgba(0,100,160,.28),inset 0 1px 0 #fff,inset 0 0 0 1px rgba(255,255,255,.3);
+  -webkit-backdrop-filter:blur(12px) saturate(1.4);
+  backdrop-filter:blur(12px) saturate(1.4);
+}
+/* Glossy reflection across the top of the panel */
+main::before{
+  content:"";
+  position:absolute;
+  top:0;left:0;right:0;
+  height:38%;
+  z-index:-1;
+  pointer-events:none;
+  border-radius:1.5rem 1.5rem 50% 50% / 1.5rem 1.5rem 2rem 2rem;
+  background:linear-gradient(180deg,rgba(255,255,255,.6),rgba(255,255,255,0));
+}
+
+/* ---------- Headings ---------- */
+h1{
+  margin:.2rem 0 .8rem;
+  font-weight:400;
+  font-size:2.4rem;
+  letter-spacing:.01em;
+  color:#0a4a82;
+  text-shadow:0 1px 0 #fff,0 3px 10px rgba(255,255,255,.9);
+}
+h2{
+  margin-top:2rem;
+  padding-bottom:.35rem;
+  font-weight:600;
+  color:#0a5a96;
+  text-shadow:0 1px 0 rgba(255,255,255,.9);
+  background:linear-gradient(90deg,#2bb6f0,#7ee07a 60%,rgba(126,224,122,0)) left bottom / 100% 3px no-repeat;
+}
+
+/* ---------- Links ---------- */
+a{color:#0a5aa8;text-underline-offset:.15em}
+a:hover{color:#067a5a}
+main a:not(nav a){font-weight:600}
+
+/* ---------- Cards (activities) ---------- */
+article{
+  margin:1.2rem 0;
+  padding:1rem 1.4rem 1.1rem;
+  border-radius:1rem;
+  border:1px solid rgba(255,255,255,.9);
+  background:linear-gradient(180deg,rgba(255,255,255,.9),rgba(222,246,255,.65));
+  box-shadow:0 4px 14px rgba(0,100,160,.22),inset 0 1px 0 #fff;
+}
+article h2{margin-top:0}
+article p{margin:.4rem 0}
+
+/* ---------- Notice box ---------- */
+aside{
+  margin-top:1.5rem;
+  border-left:4px solid #3cb44b;
+  border-radius:0 1rem 1rem 0;
+  padding:.6rem 1rem;
+  background:linear-gradient(180deg,rgba(235,255,238,.85),rgba(205,245,212,.6));
+  box-shadow:0 2px 8px rgba(40,140,60,.18),inset 0 1px 0 rgba(255,255,255,.9);
+}
+
+/* ---------- Tables ---------- */
+table{
+  width:100%;
+  border-collapse:separate;
+  border-spacing:0;
+  margin:.5rem 0 1rem;
+  border:1px solid rgba(40,140,200,.55);
+  border-radius:1rem;
+  overflow:hidden;
+  background:rgba(255,255,255,.7);
+  box-shadow:0 4px 14px rgba(0,100,160,.2);
+}
+caption{
+  caption-side:top;
+  text-align:left;
+  padding:.2rem .2rem .5rem;
+  font-style:italic;
+  color:#35566f;
+}
+th,td{
+  padding:.55rem .9rem;
+  text-align:left;
+  border-bottom:1px solid rgba(40,140,200,.25);
+}
+th{
+  color:#063a66;
+  font-weight:600;
+  text-shadow:0 1px 0 rgba(255,255,255,.8);
+  background:linear-gradient(180deg,#f2fcff 0%,#b5ecff 48%,#8fdcf8 52%,#c4f2ff 100%);
+  border-bottom:1px solid rgba(10,110,170,.5);
+}
+tr:last-child td{border-bottom:0}
+tr:nth-child(even) td{background:rgba(190,235,255,.35)}
+
+/* ---------- Lists ---------- */
+ul{padding-left:1.4rem}
+li::marker{color:#2bb6f0}
+
+/* ---------- Form controls (for future pages) ---------- */
+label{display:block;margin:.7rem 0;font-weight:600;color:#0a4a82}
+input,select,button{font:inherit;padding:.4rem .7rem;color:#12304a}
+input,select{
+  border:1px solid rgba(10,110,170,.55);
+  border-radius:.7rem;
+  background:linear-gradient(180deg,#e9f7ff,#fff);
+  box-shadow:inset 0 2px 4px rgba(0,80,140,.2);
+}
+button{
+  cursor:pointer;
+  font-weight:600;
+  color:#063a66;
+  padding:.45rem 1.3rem;
+  border-radius:999px;
+  border:1px solid rgba(10,110,170,.65);
+  background:linear-gradient(180deg,#f2fcff 0%,#b5ecff 48%,#7fd8f7 52%,#b9f0ff 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 2px 6px rgba(0,80,140,.35);
+  text-shadow:0 1px 0 rgba(255,255,255,.8);
+}
+button:hover{filter:brightness(1.07) saturate(1.2)}
+
+/* ---------- Code blocks ---------- */
+pre{
+  background:rgba(255,255,255,.75);
+  border:1px solid rgba(40,140,200,.35);
+  border-radius:.8rem;
+  padding:1rem;
+  overflow:auto;
+  box-shadow:inset 0 2px 6px rgba(0,80,140,.12);
+}
+
+/* ---------- Footer: small glass strip ---------- */
+footer{
+  margin-top:2.5rem;
+  padding:.6rem 1rem;
+  text-align:center;
+  font-size:.9rem;
+  color:#0d3f66;
+  border:1px solid rgba(255,255,255,.85);
+  border-radius:999px;
+  background:linear-gradient(180deg,rgba(255,255,255,.65),rgba(255,255,255,.35));
+  box-shadow:0 4px 14px rgba(0,100,160,.2),inset 0 1px 0 #fff;
+  -webkit-backdrop-filter:blur(8px);
+  backdrop-filter:blur(8px);
+}
+
+/* ---------- Accessibility ---------- */
+:focus-visible{outline:3px solid #aa5b00;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important}
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width:40rem){
+  main{padding:1.2rem 1.1rem 1.5rem}
+  h1{font-size:1.9rem}
+  nav{border-radius:1.4rem}
+}
+
+/* ---------- Print: plain, no glass or bubbles ---------- */
+@media print{
+  html{background:#fff}
+  body::before,main::before{display:none}
+  nav{display:none}
+  body{max-width:none;color:#000}
+  main{background:none;border:0;box-shadow:none;padding:0;-webkit-backdrop-filter:none;backdrop-filter:none}
+  article,aside,table,footer{box-shadow:none}
+}
