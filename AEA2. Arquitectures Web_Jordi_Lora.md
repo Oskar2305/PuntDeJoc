@@ -9,20 +9,6 @@
 **Mòdul**: [0614 \- Desplegament d'aplicacions](https://aulavirtual.iesthosicodina.cat/course/view.php?id=268)  
 **Data de lliurament:** 6 de desembre de 2026
 
-**Índex**
-
-**[Encarrec 1\. Pàgina Estàtica	](#encarrec-1.-pàgina-estàtica)**
-
-**[Encarrec 2\. Portal Dinàmic amb PHP	](#encarrec-2.-portal-dinàmic-amb-php)**
-
-**[Encarrec 3\. Dades i classificació	](#encarrec-3.-dades-i-classificació)**
-
-**[Encarrec 4\. Aplicació Java	](#encarrec-4.-aplicació-java)**
-
-**[Encarrec 5\. Desplegament en contenidors	](#encarrec-5.-desplegament-en-contenidors)**
-
-**[Taula d’Incidències	](#taula-d’incidències)**
-
 # **Encarrec 1\. Pàgina Estàtica**
 
 **Primer pas**: Descarregar el ZIP.  
