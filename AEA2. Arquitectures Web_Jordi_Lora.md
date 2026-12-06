@@ -11,19 +11,19 @@
 
 **Índex**
 
-**[Encarrec 1\. Pàgina Estàtica	1](#encarrec-1.-pàgina-estàtica)**
+**[Encarrec 1\. Pàgina Estàtica	](#encarrec-1.-pàgina-estàtica)**
 
-[**Encarrec 2\. Portal Dinàmic amb PHP	2**](#encarrec-2.-portal-dinàmic-amb-php)
+**[Encarrec 2\. Portal Dinàmic amb PHP	](#encarrec-2.-portal-dinàmic-amb-php)**
 
-[**Encarrec 3\. Dades i classificació	3**](#encarrec-3.-dades-i-classificació)
+**[Encarrec 3\. Dades i classificació	](#encarrec-3.-dades-i-classificació)**
 
-[**Encarrec 4\. Aplicació Java	5**](#encarrec-4.-aplicació-java)
+**[Encarrec 4\. Aplicació Java	](#encarrec-4.-aplicació-java)**
 
-[**Encarrec 5\. Desplegament en contenidors	7**](#encarrec-5.-desplegament-en-contenidors)
+**[Encarrec 5\. Desplegament en contenidors	](#encarrec-5.-desplegament-en-contenidors)**
 
-[**Taula d’Incidències	9**](#taula-d’incidències)
+**[Taula d’Incidències	](#taula-d’incidències)**
 
-# **Encarrec 1\. Pàgina Estàtica** {#encarrec-1.-pàgina-estàtica}
+# **Encarrec 1\. Pàgina Estàtica**
 
 **Primer pas**: Descarregar el ZIP.  
 **Segon pas**: Instal·lar apache a la terminal amb la següent comanda:
@@ -47,7 +47,7 @@ sudo systemctl status apache2
 
 # 
 
-# **Encarrec 2\. Portal Dinàmic amb PHP** {#encarrec-2.-portal-dinàmic-amb-php}
+# **Encarrec 2\. Portal Dinàmic amb PHP**
 
 **Primer pas**: Descarregar el ZIP.  
 **Segon pas**: Instal·lar PHP-FPM amb la següent comanda i activar la configuració:
@@ -79,7 +79,7 @@ sudo systemctl reload apache2
 **Sisè pas**: Moure el ZIP descarregat a la carpeta “/var/www/html” i extreure-ho.  
 **Setè pas**: En el buscador, cerca “localhost” i et mostrarà la pàgina web dinàmica.
 
-# **Encarrec 3\. Dades i classificació** {#encarrec-3.-dades-i-classificació}
+# **Encarrec 3\. Dades i classificació**
 
 **Primer pas**: Descarregar el ZIP.  
 **Segon pas**: Instal·lar MariaDB amb la següent comanda:
@@ -125,7 +125,7 @@ $opciones = [
 
 **Vuitè pas**: En el buscador, cerca “localhost” i et mostrarà la pàgina web amb la informació de la base de dades.
 
-# **Encarrec 4\. Aplicació Java** {#encarrec-4.-aplicació-java}
+# **Encarrec 4\. Aplicació Java**
 
 **Primer pas**: Descarregar el ZIP.  
 **Segon pas**: Instal·lar JDK 21 i Tomcat  10 amb la següent comanda:
@@ -187,7 +187,7 @@ sudo systemctl status tomcat10
 
 **Deuè pas**: En el buscador, cerca “http\://127.0.0.1:8080/tornejos/” i et mostrarà la pàgina web.
 
-# **Encarrec 5\. Desplegament en contenidors** {#encarrec-5.-desplegament-en-contenidors}
+# **Encarrec 5\. Desplegament en contenidors**
 
 **Primer pas**: Descarregar el ZIP i l’arxiu “intalacioDockerCompose.sh”.  
 **Segon pas**: Executa l’arxiu bash i entra a la web del Portainer “https\://localhost:9443”.
@@ -248,7 +248,7 @@ sudo docker compose ps
 
 **Novè pas**: Comprova que es mostren les pàgines web a “[http\://127.0.0.1:8081/](http://127.0.0.1:8081/)” (Web i PHP) i també a “[http\://127.0.0.1:8082/tornejos/](http://127.0.0.1:8082/tornejos/)” (Java/Tomcat)
 
-# **Taula d’Incidències** {#taula-d’incidències}
+# **Taula d’Incidències** 
 
 | Encarrec | Servei | Funciona | Problema | Solució |
 | :---: | :---: | :---: | :---: | :---: |
