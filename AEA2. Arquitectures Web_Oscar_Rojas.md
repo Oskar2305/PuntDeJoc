@@ -185,7 +185,7 @@ sudo systemctl status tomcat10
 2. **Instal·lació de Docker i Portainer:** Executa l'script d'instal·lació, al navegador web cerca “[https\://localhost:9443](https://localhost:9443)” :
 
 ```
-sudo bash intalacioDockerCompose.sh
+sudo bash intalacionDockerCompose.sh
 ```
 
 3. **Configuració de Portainer:** Crea l'usuari administrador. Si et demana el token de seguretat, utilitza la següent comanda per obtenir-ho:
