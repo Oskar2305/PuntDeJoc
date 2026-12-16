@@ -181,8 +181,8 @@ sudo systemctl status tomcat10
 
 ## **5.1.  Primer contenidor: la web estàtica (Procediment)**
 
-1. **Obtenció dels fitxers:** Descarrega el ZIP i l'script “intalacioDockerCompose.sh”.  
-2. **Instal·lació de Docker i Portainer:** Executa l'script d'instal·lació, al navegador web cerca “[https\://localhost:9443](https://localhost:9443)” :
+1. **Obtenció dels fitxers:** Descarrega el ZIP i l'script intalacioDockerCompose.sh.  
+2. **Instal·lació de Docker i Portainer:** Executa l'script d'instal·lació, al navegador web cerca [https\://localhost:9443](https://localhost:9443) :
 
 ```
 sudo bash intalacionDockerCompose.sh
