@@ -1,6 +1,6 @@
 # Informe de recreación del entorno — «Punto de Juego» (Zaid)
 
-La recreación del entorno de Zaid en **Ubuntu** ha salido **redonda**. Aunque la documentación original estaba pensada para **Fedora 42** (con `dnf`, `httpd` y SELinux), la migración a la pila de Ubuntu (`apt`, `apache2`, AppArmor y **PHP 8.5**) se resolvió con total soltura, demostrando la robustez de la arquitectura del proyecto y su facilidad para desplegarse en distintos sistemas Linux.
+La recreación del entorno de Zaid en **Ubuntu** ha salido **redonda**. Aunque la documentación original estaba pensada para **Fedora 42** (con `dnf`, `httpd` y SELinux), la migración a la pila de Ubuntu (`apt`, `apache2`, AppArmor y **PHP 8.5**) se resolvió.
 
 ## Valoración general
 
